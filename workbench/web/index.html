@@ -1,18 +1,88 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="/static/style.css"><title>Workspace</title></head>
-<body>
-<header><strong id="name"></strong><div id="role"></div></header>
-<div class="layout">
-<aside><button id="create" class="primary">＋ New run</button><h4>Recent runs</h4><nav></nav><a href="/docs">API reference ↗</a></aside>
-<main><div id="alert" role="alert" hidden></div>
-<section id="new" hidden><h1 id="start"></h1><p id="intro"></p><form id="input"><div id="fields"></div>
-<details><summary>Advanced input · JSON</summary><textarea id="raw" rows="13" spellcheck="false"></textarea></details>
-<div class="actions"><button class="primary" type="submit">Start processing</button><button type="button" id="sample">Run sample</button><button type="button" id="cancel">Cancel</button></div></form></section>
-<section id="run" hidden><div class="between"><div><div id="crumb"></div><h1 id="heading"></h1></div><div id="actions" class="actions"></div></div>
-<div id="metrics"></div><div id="stage"></div>
-<div id="workspace"><article><div class="between toolbar"><h2 id="title"></h2><div class="actions"><input id="search" type="search" placeholder="Filter results" aria-label="Filter results"><label><input type="checkbox" id="issues"> Review only</label></div></div>
-<div id="table"></div></article>
-<article id="inspector"></article></div>
-<article id="history"></article></section>
-</main></div><script type="module" src="/static/app.js"></script></body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <title>Workspace</title>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg
+          id="symbol"
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          stroke-width="2.6"
+          aria-hidden="true"
+        >
+          <path /></svg
+        ><strong id="name"></strong>
+      </div>
+      <div class="tools">
+        <span id="role"></span><button id="recent">History</button
+        ><button id="create">New run</button>
+      </div>
+    </header>
+    <dialog id="drawer">
+      <div class="line">
+        <h2>History</h2>
+        <button id="close">Close</button>
+      </div>
+      <nav></nav>
+      <article id="history"></article>
+      <a href="/docs">API reference</a>
+    </dialog>
+    <main>
+      <div id="alert" role="alert" hidden></div>
+      <section id="new" hidden>
+        <h1 id="start"></h1>
+        <p id="intro"></p>
+        <form id="input">
+          <div id="fields"></div>
+          <details>
+            <summary>Advanced input · JSON</summary>
+            <textarea id="raw" rows="13" spellcheck="false"></textarea>
+          </details>
+          <div class="actions">
+            <button class="primary" type="submit">Start processing</button
+            ><button type="button" id="sample">Run sample</button
+            ><button type="button" id="cancel">Cancel</button>
+          </div>
+        </form>
+      </section>
+      <section id="run" hidden>
+        <div class="line top">
+          <div>
+            <h1 id="heading"></h1>
+            <span id="crumb"></span>
+          </div>
+          <div class="actions" id="actions"></div>
+        </div>
+        <div id="layout">
+          <div id="metrics"></div>
+          <div id="stage"></div>
+          <article id="list">
+            <div class="line toolbar">
+              <h2 id="title"></h2>
+              <div class="tools">
+                <input
+                  id="search"
+                  type="search"
+                  placeholder="Filter"
+                  aria-label="Filter results"
+                /><label><input type="checkbox" id="issues" /> Flagged</label>
+              </div>
+            </div>
+            <div id="table"></div>
+          </article>
+          <article id="inspector"></article>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>

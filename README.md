@@ -57,30 +57,3 @@ To use MCP over stdio set the working directory to workbench, use the virtual en
 ## Deployment boundaries
 
 Run this as a private local service. Expose only the loopback endpoint and use a trusted SSH tunnel for remote access. Do not put shared credentials on a public listener. Keep real identity data, financial records, keys, uploaded media, runtime databases and model weights out of version control. The worker stores original inputs and review notes. Use fictional records for demonstrations. The MCP process reads the same workspace as the API and must be run under a trusted OS account.
-
-## Verification record
-
-```json
-{
-  "source": "Deterministic synthetic records. No merchant data.",
-  "orders": 10000,
-  "deposits": 2000,
-  "expected_cents": 8500000,
-  "matched_cents": 8500000,
-  "elapsed_seconds": 0.308,
-  "stress": {
-    "Locations": 20,
-    "Exceptions": 0,
-    "Absolute variance": "C$0.00",
-    "Duplicates": 0
-  },
-  "exception_sample": {
-    "Locations": 3,
-    "Exceptions": 5,
-    "Absolute variance": "C$216.00",
-    "Duplicates": 1
-  }
-}
-```
-
-Independent work sample by Dhia Eddine Mahdaoui. No access to an employer’s internal systems.
