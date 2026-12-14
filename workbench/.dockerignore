@@ -1,0 +1,9 @@
+*
+!*.py
+!schema.sql
+!sample.json
+!requirements.lock
+!web/
+!web/**
+!docs/
+!docs/verification.json

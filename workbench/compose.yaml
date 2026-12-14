@@ -1,0 +1,17 @@
+name: settlement-desk
+services:
+  api:
+    build: .
+    ports: ["127.0.0.1:8813:8080"]
+    environment:
+      REVIEW_KEY: ${REVIEW_KEY:?Set REVIEW_KEY}
+      VIEW_KEY: ${VIEW_KEY:-}
+      BIND: 0.0.0.0
+      SEPARATE_WORKER: '1'
+    volumes: ["state:/app/var"]
+  worker:
+    build: .
+    command: ["python", "app.py", "worker"]
+    volumes: ["state:/app/var"]
+volumes:
+  state:

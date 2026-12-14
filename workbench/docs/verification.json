@@ -1,0 +1,20 @@
+{
+  "source": "Deterministic synthetic records. No merchant data.",
+  "orders": 10000,
+  "deposits": 2000,
+  "expected_cents": 8500000,
+  "matched_cents": 8500000,
+  "elapsed_seconds": 0.308,
+  "stress": {
+    "Locations": 20,
+    "Exceptions": 0,
+    "Absolute variance": "C$0.00",
+    "Duplicates": 0
+  },
+  "exception_sample": {
+    "Locations": 3,
+    "Exceptions": 5,
+    "Absolute variance": "C$216.00",
+    "Duplicates": 1
+  }
+}

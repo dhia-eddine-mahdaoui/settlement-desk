@@ -1,0 +1,5 @@
+{
+  "orders": "store,order,batch,date,gross,refund,fee\nKitsilano,O1,251,2026-12-10,450,20,10\nKitsilano,O2,251,2026-12-10,730,0,10\nBurrard,O3,252,2026-12-10,750,25,10\nBurrard,O3,252,2026-12-10,750,25,10\nAirport,O4,253,2026-12-10,645,0,15\nBurrard,O5,254,2026-12-10,160,0,4\nAirport,O6,255,2026-12-10,200,5,5\nAirport,O7,256,2026-12-10,n/a,0,0",
+  "bank": "deposit,store,batch,date,amount\nP1,Kitsilano,251,2026-12-11,720\nP2,Kitsilano,251,2026-12-12,420\nP3,Burrard,252,2026-12-11,700\nP4,Airport,253,2026-12-12,630\nP5,Airport,255,2026-12-16,190\nP6,Burrard,257,2026-12-11,45",
+  "settlement_days": 3
+}
